@@ -1,12 +1,136 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
-    <meta charset="utf-8">
-    <title>我的个人博客</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人技术博客</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Microsoft YaHei", sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #acb6e5);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        /* 顶部导航栏 */
+        nav {
+            background: rgba(255,255,255,0.9);
+            max-width: 1000px;
+            margin: 0 auto 30px;
+            padding: 18px 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #4a5568;
+            margin-left: 25px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+        .nav-links a:hover {
+            color: #3182ce;
+        }
+        /* 主容器 */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        /* 卡片样式 */
+        .card {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 35px;
+            margin-bottom: 25px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+        }
+        h1 {
+            text-align: center;
+            color: #2d3748;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        .divider {
+            height: 3px;
+            width: 80px;
+            background: linear-gradient(90deg, #74ebd5, #acb6e5);
+            margin: 0 auto 25px;
+            border-radius: 3px;
+        }
+        p {
+            font-size: 17px;
+            line-height: 1.9;
+            color: #4a5568;
+            margin: 12px 0;
+        }
+        .tip-box {
+            background: #f0f8ff;
+            padding: 16px 20px;
+            border-left: 5px solid #3182ce;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        /* 底部版权 */
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #fff;
+            font-size: 15px;
+        }
+    </style>
 </head>
 <body>
-    <h1>欢迎来到我的博客</h1>
-    <p>这里用来记录日常学习与生活随笔。</p >
-    <p>分享技术心得与生活趣事。</p >
+    <!-- 导航栏 -->
+    <nav>
+        <div class="nav-title">我的博客小屋</div>
+        <div class="nav-links">
+            首页
+            技术笔记
+            日常随笔
+            关于我
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- 首页主卡片 -->
+        <div class="card">
+            <h1>欢迎来到我的个人博客</h1>
+            <div class="divider"></div>
+            <p>✨ 这里是记录学习与生活的小天地，主要分享编程学习、前端后端踩坑笔记。</p >
+            <p>💻 目前正在学习 Node.js、HTML、CSS 相关开发知识，会持续更新实战代码案例。</p >
+            
+            <div class="tip-box">
+                <p><strong>博客更新说明：</strong> 每周固定更新1-2篇技术干货，包含完整可运行代码，新手也能直接复制使用。</p >
+            </div>
+
+            <p>🌿 除代码之外，也会随手记录生活碎片、学习感悟，当作长期成长存档。</p >
+            <p>📅 本站搭建时间：2026年07月02日，基于 GitHub Pages 免费部署。</p >
+        </div>
+
+        <!-- 第二篇内容卡片 -->
+        <div class="card">
+            <h2 style="color:#2d3748;margin-bottom:15px;">近期学习计划</h2>
+            <p>1. 巩固 Express 后端接口、跨域 CORS 知识点</p >
+            <p>2. 学习美化网页 CSS 样式，制作更多好看页面</p >
+            <p>3. 尝试搭建完整个人静态网站</p >
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer>
+        © 2026 我的个人博客 | Powered by GitHub Pages
+    </footer>
 </body>
 </html>
